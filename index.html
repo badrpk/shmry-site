@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shmry Cloud</title>
+<meta name="description" content="Shmry is the cloud behind the Xerus family of apps: file storage, a database and API keys, with backup copies on your own devices.">
+<meta property="og:title" content="Shmry Cloud">
+<meta property="og:description" content="File storage, a database and API keys, with backup copies on your own devices.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shmry.com/">
+<meta name="theme-color" content="#0077b6">
+<link rel="canonical" href="https://shmry.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06182b);--ink:light-dark(#0b2239,#e8f4fc);--soft:light-dark(#e0f2ff,#0c2a47);--quiet:light-dark(#3f5a73,#a9c5da);--link:light-dark(#005f94,#7fd0f7)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,84px) max(5vw,18px)}
+.in{max-width:1120px;margin:auto}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(27px,3.4vw,38px);line-height:1.12;letter-spacing:-.01em;margin-bottom:28px;text-wrap:balance}
+h3{font-size:20px;margin-bottom:6px}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid #ffc94d;outline-offset:3px;border-radius:4px}
+.hero{background:linear-gradient(135deg,#0077b6,#023e8a);color:#fff;padding-top:0;padding-bottom:0;overflow:hidden}
+nav{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding:18px 0}
+nav a{color:#fff;text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav .name{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;margin-right:auto}
+nav svg{width:38px}
+.top{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center;padding-block:clamp(20px,4vw,56px) 0}
+.top p{font-size:20px;margin:20px 0 28px;max-width:34em}
+.go{display:inline-block;background:#fff;color:#023e8a;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:999px}
+.top>div{padding-bottom:clamp(36px,6vw,84px);position:relative;z-index:1}
+.top>svg{width:100%;display:block;align-self:end;overflow:visible}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 56px}
+.list p,.steps p,.note{color:var(--quiet);max-width:38em}
+.soft{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.note{margin-top:32px}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;padding:0;margin:0;list-style:none}
+.apps li{padding:16px 0;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.apps b{display:block}
+.apps span{color:var(--quiet)}
+footer{background:#023e8a;color:#fff}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px}
+footer a{color:#fff;padding:6px 0}
+footer p{margin-right:auto;padding:6px 0}
+@media(max-width:800px){.top,.list,.steps{grid-template-columns:1fr}.apps{grid-template-columns:1fr 1fr;gap:0 24px}.top>div{padding-bottom:0}}
+@media(max-width:460px){nav .name{width:100%}nav{gap:0 22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band hero">
+<div class="in">
+<nav aria-label="Main">
+<a class="name" href="/"><svg viewBox="130 90 330 300" aria-hidden="true"><path fill="#fff" d="M176 372A84 84 0 0 1 164 205A106 106 0 0 1 366 216A79 79 0 0 1 344 372Z"/><path stroke="#0077b6" stroke-width="32" stroke-linecap="round" d="M196 268H316M196 320H316"/></svg>Shmry</a>
+<a href="#services">Services</a>
+<a href="#devices">Your devices</a>
+<a href="#apps">Apps</a>
+</nav>
+<div class="top">
+<div>
+<h1>The cloud behind the Xerus apps</h1>
+<p>Shmry stores files, keeps records and connects programs with API keys. It also keeps backup copies on devices you own.</p>
+<a class="go" href="#services">See what it does</a>
+</div>
+<svg viewBox="0 0 600 440" role="img" aria-label="A cloud holding two servers, sending backup copies to a laptop and a phone">
+<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#cdeafb"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1491cf"/><stop offset="1" stop-color="#0077b6"/></linearGradient><clipPath id="k"><path d="M172 262A78 78 0 0 1 164 107A110 110 0 0 1 374 90A88 88 0 0 1 432 262Z"/></clipPath></defs>
+<path fill="#2bb3ea" opacity=".35" d="M-1200 372C-900 310 -400 420 0 372C90 322 170 350 262 330S470 270 600 322S1300 380 1800 320V441H-1200Z"/>
+<path fill="#2bb3ea" opacity=".45" d="M-1200 390C-800 440 -300 440 0 410C130 372 220 402 330 384S510 350 600 380S1300 400 1800 390V441H-1200Z"/>
+<path fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round" d="M222 262C214 292 204 306 190 322M404 262C420 284 436 292 452 304"/>
+<path fill="url(#c)" d="M172 262A78 78 0 0 1 164 107A110 110 0 0 1 374 90A88 88 0 0 1 432 262Z"/>
+<path clip-path="url(#k)" fill="#a9d8f3" d="M116 232Q138 262 172 262H432A88 88 0 0 0 502 222Q470 240 424 240H178Q142 240 116 232Z"/>
+<rect x="196" y="120" width="216" height="46" rx="12" fill="url(#s)"/><rect x="196" y="178" width="216" height="46" rx="12" fill="url(#s)"/>
+<g fill="#fff"><circle cx="386" cy="143" r="6"/><circle cx="386" cy="201" r="6"/></g><g fill="#ffc94d"><circle cx="364" cy="143" r="6"/><circle cx="364" cy="201" r="6"/></g>
+<path stroke="#7fd0f7" stroke-width="6" stroke-linecap="round" d="M218 143H300M218 201H278"/>
+<rect x="92" y="326" width="180" height="96" rx="10" fill="#012a5e"/><rect x="101" y="335" width="162" height="80" rx="4" fill="#e0f2ff"/>
+<path fill="#0a4f94" d="M66 422H298L286 434Q284 436 278 436H86Q80 436 78 434Z"/>
+<rect x="430" y="308" width="72" height="128" rx="13" fill="#012a5e"/><rect x="437" y="318" width="58" height="108" rx="6" fill="#e0f2ff"/>
+<g fill="#0077b6"><path d="M164 392A15 15 0 0 1 162 363A20 20 0 0 1 201 365A14 14 0 0 1 198 392Z"/><path d="M454 386A11 11 0 0 1 452 364A15 15 0 0 1 481 366A10 10 0 0 1 479 386Z"/></g>
+</svg>
+</div>
+</div>
+</header>
+<main>
+<section class="band" id="services"><div class="in">
+<h2>What Shmry does</h2>
+<div class="list">
+<div><h3>File storage</h3><p>Keep files in buckets that are private to your account.</p></div>
+<div><h3>Database</h3><p>Save records in simple tables, and look each one up by its key.</p></div>
+<div><h3>API keys</h3><p>Let your own programs read and write your data. Choose read only or read and write, and revoke a key at any time.</p></div>
+<div><h3>Usage and activity</h3><p>See how much storage you use, how many API calls you make and what changed recently.</p></div>
+</div>
+<p class="note">Shmry is in early access. Features and limits can change while we build it.</p>
+</div></section>
+<section class="band soft" id="devices"><div class="in">
+<h2>Your own devices can keep the backups</h2>
+<div class="steps">
+<div><h3>Add a device</h3><p>Turn on backup copies in the Shmry app on an Android phone you own.</p></div>
+<div><h3>Set the space</h3><p>Choose how much room Shmry can use. It never takes more than that.</p></div>
+<div><h3>Stop when you like</h3><p>Remove the device in the app, and Shmry stops using it.</p></div>
+</div>
+</div></section>
+<section class="band" id="apps"><div class="in">
+<h2>Apps that run on Shmry</h2>
+<ul class="apps">
+<li><b>Xerus</b><span>Rides, repairs and deliveries</span></li>
+<li><b>Tameer</b><span>Construction jobs and quotes</span></li>
+<li><b>Rangoons</b><span>Shopping from local sellers</span></li>
+<li><b>Cosmos</b><span>Photos, clips and chats</span></li>
+<li><b>Nifdu</b><span>App building</span></li>
+<li><b>Huobz</b><span>Business records</span></li>
+</ul>
+<p class="note">See the apps you can install today on the <a href="https://badrpk.github.io/xerus-engineering/">Xerus Engineering page</a>.</p>
+</div></section>
+</main>
+<footer class="band"><div class="in">
+<p>© 2026 Xerus Engineering Pvt Ltd</p>
+<a href="https://badrpk.github.io/xerus-engineering/#contact">Contact</a>
+<a href="https://badrpk.github.io/xerus-legal/privacy.html">Privacy policy</a>
+<a href="https://badrpk.github.io/xerus-legal/delete-account.html">Delete your account</a>
+</div></footer>
+</body>
+</html>
